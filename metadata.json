@@ -1,0 +1,5 @@
+{
+  "name": "Ask Domo",
+  "description": "A Gemini-Enterprise-style conversational AI assistant over Domo data — natural-language questions answered from datasets (NL→SQL) or documents (RAG), with provenance shown as Answer / Data / Source tabs.",
+  "requestFramePermissions": []
+}

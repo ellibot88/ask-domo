@@ -1,0 +1,30 @@
+{
+  "_comment": "Input/output contract for the ask-domo-catalog Code Engine package. Use when creating the package (POST /api/codeengine/v2/packages) — the create payload uses 'inputs' (NOT 'parameters'). Release v1.0.0, then copy the packageId into ../../public/manifest.json packagesMapping and pin version 1.0.0.",
+  "name": "ask-domo-catalog",
+  "description": "Instance-wide dataset catalog + query proxy for the Ask Domo app.",
+  "functions": [
+    {
+      "name": "listDatasets",
+      "inputs": [
+        { "name": "query", "type": "string", "nullable": true },
+        { "name": "limit", "type": "number", "nullable": true }
+      ],
+      "output": { "name": "datasets", "type": "object" }
+    },
+    {
+      "name": "getSchema",
+      "inputs": [
+        { "name": "datasetId", "type": "string", "nullable": false }
+      ],
+      "output": { "name": "columns", "type": "object" }
+    },
+    {
+      "name": "runSql",
+      "inputs": [
+        { "name": "datasetId", "type": "string", "nullable": false },
+        { "name": "sql", "type": "string", "nullable": false }
+      ],
+      "output": { "name": "result", "type": "object" }
+    }
+  ]
+}

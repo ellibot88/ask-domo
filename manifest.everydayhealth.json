@@ -1,0 +1,299 @@
+{
+  "name": "ask-domo",
+  "version": "0.1.0",
+  "size": {
+    "width": 1,
+    "height": 1
+  },
+  "fullpage": true,
+  "fileName": "manifest.json",
+  "id": "c5b94f49-08a8-44e6-918f-006ba8aefd1d",
+  "proxyId": "7431bf07-3433-42c2-b93f-cefd04f3c3e6",
+  "datasetsMapping": [],
+  "collections": [
+    {
+      "name": "ChatThreads",
+      "schema": {
+        "columns": [
+          {
+            "name": "title",
+            "type": "STRING"
+          },
+          {
+            "name": "createdAt",
+            "type": "STRING"
+          },
+          {
+            "name": "updatedAt",
+            "type": "STRING"
+          },
+          {
+            "name": "userId",
+            "type": "STRING"
+          },
+          {
+            "name": "messagesJson",
+            "type": "STRING"
+          }
+        ]
+      }
+    },
+    {
+      "name": "QuestionLog",
+      "schema": {
+        "columns": [
+          {
+            "name": "userId",
+            "type": "STRING"
+          },
+          {
+            "name": "userName",
+            "type": "STRING"
+          },
+          {
+            "name": "text",
+            "type": "STRING"
+          },
+          {
+            "name": "route",
+            "type": "STRING"
+          },
+          {
+            "name": "datasetUsed",
+            "type": "STRING"
+          },
+          {
+            "name": "sql",
+            "type": "STRING"
+          },
+          {
+            "name": "latencyMs",
+            "type": "LONG"
+          },
+          {
+            "name": "threadId",
+            "type": "STRING"
+          },
+          {
+            "name": "timestamp",
+            "type": "STRING"
+          }
+        ]
+      }
+    }
+  ],
+  "packagesMapping": [
+    {
+      "name": "ask-domo-catalog",
+      "alias": "listDatasets",
+      "packageId": "30ae5aee-b364-40e9-82b1-d1ae2754b31b",
+      "version": "1.0.2",
+      "functionName": "listDatasets",
+      "parameters": [
+        {
+          "name": "query",
+          "displayName": "query",
+          "type": "string",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "query"
+        },
+        {
+          "name": "limit",
+          "displayName": "limit",
+          "type": "number",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "limit"
+        },
+        {
+          "name": "offset",
+          "displayName": "offset",
+          "type": "number",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "offset"
+        }
+      ],
+      "output": {
+        "name": "datasets",
+        "displayName": "datasets",
+        "type": "object",
+        "value": null,
+        "nullable": false,
+        "isList": false,
+        "children": [],
+        "entitySubType": null,
+        "alias": "datasets"
+      }
+    },
+    {
+      "name": "ask-domo-catalog",
+      "alias": "getSchema",
+      "packageId": "30ae5aee-b364-40e9-82b1-d1ae2754b31b",
+      "version": "1.0.2",
+      "functionName": "getSchema",
+      "parameters": [
+        {
+          "name": "datasetId",
+          "displayName": "datasetId",
+          "type": "string",
+          "value": null,
+          "nullable": false,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "datasetId"
+        }
+      ],
+      "output": {
+        "name": "columns",
+        "displayName": "columns",
+        "type": "object",
+        "value": null,
+        "nullable": false,
+        "isList": false,
+        "children": [],
+        "entitySubType": null,
+        "alias": "columns"
+      }
+    },
+    {
+      "name": "ask-domo-catalog",
+      "alias": "runSql",
+      "packageId": "30ae5aee-b364-40e9-82b1-d1ae2754b31b",
+      "version": "1.0.2",
+      "functionName": "runSql",
+      "parameters": [
+        {
+          "name": "datasetId",
+          "displayName": "datasetId",
+          "type": "string",
+          "value": null,
+          "nullable": false,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "datasetId"
+        },
+        {
+          "name": "sql",
+          "displayName": "sql",
+          "type": "string",
+          "value": null,
+          "nullable": false,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "sql"
+        }
+      ],
+      "output": {
+        "name": "result",
+        "displayName": "result",
+        "type": "object",
+        "value": null,
+        "nullable": false,
+        "isList": false,
+        "children": [],
+        "entitySubType": null,
+        "alias": "result"
+      }
+    },
+    {
+      "name": "ask-domo-catalog",
+      "alias": "searchDatasets",
+      "packageId": "30ae5aee-b364-40e9-82b1-d1ae2754b31b",
+      "version": "1.0.2",
+      "functionName": "searchDatasets",
+      "parameters": [
+        {
+          "name": "query",
+          "displayName": "query",
+          "type": "string",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "query"
+        },
+        {
+          "name": "nameContains",
+          "displayName": "nameContains",
+          "type": "string",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "nameContains"
+        },
+        {
+          "name": "count",
+          "displayName": "count",
+          "type": "number",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "count"
+        },
+        {
+          "name": "offset",
+          "displayName": "offset",
+          "type": "number",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "offset"
+        },
+        {
+          "name": "sortField",
+          "displayName": "sortField",
+          "type": "string",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "sortField"
+        },
+        {
+          "name": "sortOrder",
+          "displayName": "sortOrder",
+          "type": "string",
+          "value": null,
+          "nullable": true,
+          "isList": false,
+          "children": [],
+          "entitySubType": null,
+          "alias": "sortOrder"
+        }
+      ],
+      "output": {
+        "name": "datasets",
+        "displayName": "datasets",
+        "type": "object",
+        "value": null,
+        "nullable": false,
+        "isList": false,
+        "children": [],
+        "entitySubType": null,
+        "alias": "datasets"
+      }
+    }
+  ]
+}
